@@ -1,0 +1,173 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+}
+
+#skip{
+    border: 0px solid;
+    border-radius: 6px;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    background-image: linear-gradient(to right, aquamarine, rgb(0, 183, 255));
+    padding: 10px;
+    left: 10px;
+    top:-40px;
+    z-index: 100;
+    position: absolute;
+    transition: top 0.3s ease;
+}
+
+#skip:focus{
+    top: 10px;  
+}
+
+nav{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    align-items: center;
+    justify-content: center;
+    background-color: grey;
+}
+
+nav a{
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+    border: 3px solid black;
+    padding: 10px 0px;
+    color: white;
+    transition: all 0.2s ease-in;
+}
+
+nav a:hover{
+    background-color: white;
+    color: black;
+}
+
+.active{
+    background-color: white;
+    color:black;
+}
+#intro{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(133, 133, 133,0.2);
+    margin: 10px 0px 10px 0px;
+}
+
+.intro_col{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 10px 0px 20px;
+}
+
+.intro_col img{
+    height:300px;
+    margin-left: 20px;
+}
+
+.intro_col p{
+    padding: 0px 40px;
+    font-size: 20px;
+}
+#intro h2{
+    text-align: center;
+}
+
+#region_intro{
+    display: flex;
+    justify-content: space-between;
+    gap:50px;
+    margin-bottom: 20px;
+}
+
+#region_intro img{
+    height:300px;
+    border: 5px solid black;
+    border-radius: 10px;
+}
+
+#region_intro p{
+    font-size: 20px;
+    align-items: center;
+    padding: 30px;
+}
+
+footer{
+    color: white;
+    background-color: black;
+    padding: 10px 10px 10px 30px;
+    height: 100px;
+    font-size: 17px;
+}
+
+footer a{
+    color: aqua;
+}
+
+footer a:hover{
+    color: aquamarine;
+}
+
+footer a:visited{
+    color: rgb(0, 76, 255);
+}
+/* TOKYO , OSAKA*/
+#region_illustrate{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.region_illustrate_col img{
+    width:400px;
+    height: 300px;
+    margin-left: 50px;
+    border: 5px solid grey;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.region_illustrate_col img:hover{
+    transform: scale(1.05);
+    transform: rotate(-2deg);
+}
+
+.region_illustrate_col p{
+    text-align: center;
+    padding: 5px 20px 5px 20px;
+    font-size: 20px;
+}
+/* HOKKAIDO */
+#region_illustrate_hokkaido{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+}
+
+.region_illustrate_hokkaido_col img{
+    width:400px;
+    height: 300px;
+    margin-left: 50px;
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+#region_illustrate_hokkaido .region_illustrate_hokkaido_col:nth-child(3n+1) img{
+    border: 5px solid pink;
+}
+#region_illustrate_hokkaido .region_illustrate_hokkaido_col:nth-child(3n+2) img{
+    border: 5px solid orange;
+}
+#region_illustrate_hokkaido .region_illustrate_hokkaido_col:nth-child(3n+3) img{
+    border: 5px solid blue;
+}
+.region_illustrate_hokkaido_col img:hover{
+    transform: scale(1.05);
+    transform: rotate(-2deg);
+}
+
+.region_illustrate_hokkaido_col p{
+    text-align: center;
+    padding: 5px 20px 5px 20px;
+    font-size: 20px;
+}
